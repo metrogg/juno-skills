@@ -9,6 +9,7 @@
 - `skills/master-list-management/` 清单管理：GTD + PARA 总清单，长期领域与小事分层，每个项目只有一个下一步行动。
 - `skills/material-screening/` 材料筛选：先读先核验再推荐，数字分清自报与核验，原链接、为什么好、注意什么。
 - `skills/verified-research-delivery/` 研究交付：聊天带原链接、详细版发邮箱、同渠道回复、发送后核验。
+- `skills/questioning-art/` 提问的艺术：五要素补全问题、给例子、迭代追问到能复述，不让 AI 猜。
 - `skills/learn-into-maintained-skill/` 学成 skill：把新学习领域沉淀成可复用方法并持续更新。
 
 ## 维护规则
